@@ -6,7 +6,7 @@ The United States is a North American country in between Canada and Mexico known
 
 # Spain
 
-Spain is a European country in the Iberian peninsula known for its afternoon "siesta" and its skateboards.
+Spain is a European country in the Iberian peninsula known for their afternoon "siestas" and their skateboards.
 
 ## Skateboarding in Spain
 
